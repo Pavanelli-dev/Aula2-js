@@ -123,3 +123,35 @@ else{
 
 }
 
+
+
+//array é uma lista que pode armazenar varios valores
+
+let frutas = ["Maçã","Banana", "Manga"]; //cria lista
+console.log(frutas[2]);
+console.table(frutas);
+
+frutas.push("morango");//adiciona
+console.log(frutas);
+console.table(frutas);
+
+// frutas.pop(0); //remove o ultimo
+// console.table(frutas);
+
+// frutas.splice(2);
+// console.table(frutas);
+
+
+
+
+let animais=["Pato", "Tartaruga","Macaco"];
+
+console.table(animais);
+
+animais.push("arara")
+animais.push("Galinha")
+animais.push("leão")
+console.table(animais)
+
+
+
